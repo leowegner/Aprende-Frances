@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="quiQueOu">Qui / Que / Où - French Learning</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+    <script type="module" src="js/translations.js"></script>
+    <script type="module" src="js/quiz.js"></script>
+</head>
+<body class="quiz-page">
+    <a href="index.html" class="home-button" aria-label="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <div class="container">
+        <header>
+            <div id="language-selector-container" class="language-selector"></div>
+            <h1 data-translate="quiQueOu">Qui / Que / Où</h1>
+            <p class="subtitle" data-translate="quizSubtitle">Pon a prueba tus conocimientos de pronombres relativos en francés</p>
+        </header>
+        
+        <main class="quiz-content">
+            <div id="start-screen" class="button-container">
+                <button id="start-button" class="btn" data-translate="startQuiz">Start Quiz</button>
+            </div>
+            <div id="quiz" class="quiz hidden">
+                <div class="question-container">
+                    <h2 id="question-text"></h2>
+                    <div id="options" class="options">
+                        <!-- Options will be inserted here by JavaScript -->
+                    </div>
+                </div>
+                <div class="button-container">
+                    <button id="next-btn" class="btn hidden" data-translate="nextQuestion">Siguiente Pregunta</button>
+                </div>
+            </div>
+            <div id="results" class="results hidden">
+                <h2 data-translate="quizComplete">¡Cuestionario Completado!</h2>
+                <p><span data-translate="yourScore">Tu puntuación</span>: <span id="score">0</span>/5</p>
+                <p id="result-message"></p>
+                <div class="button-container">
+                    <button id="retry-button" class="btn" data-translate="tryAgain">Try Again</button>
+                    <a href="index.html" class="btn" data-translate="backToHome">Back to Home</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script type="module">
+        import { init } from './js/quiz.js';
+        document.addEventListener('DOMContentLoaded', () => {
+            init();
+        });
+    </script>
+</body>
+</html>

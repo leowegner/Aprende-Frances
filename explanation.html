@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="explanationTitle">Explanation - French Learning</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/explanation.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="module" src="js/data.js"></script>
+    <script type="module" src="js/export.js"></script>
+    <script type="module" src="js/translations.js"></script>
+</head>
+<body class="explanation-page">
+    <a href="index.html" class="home-button" aria-label="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <div class="container">
+        <header>
+            <div id="language-selector-container" class="language-selector"></div>
+            <h1 data-translate="explanationHeader">Qui, Que, or Où?</h1>
+            <p class="subtitle" data-translate="explanationSubheader">Learn the difference between these relative pronouns.</p>
+        </header>
+        
+        <main class="explanation-content">
+            <div class="explanation-card">
+                <h2 data-translate="quiTitle">Using "Qui" (Who/That)</h2>
+                <p data-translate="quiDesc">"Qui" is a subject pronoun. It replaces a person or thing that performs the action of the verb that follows. Think of it as "who" or "that" when it's the subject.</p>
+                <p><strong>Example:</strong> <span class="example-fr">L'homme <strong>qui</strong> parle est mon ami.</span> <br> (The man <strong>who</strong> is speaking is my friend.)</p>
+            </div>
+
+            <div class="explanation-card">
+                <h2 data-translate="queTitle">Using "Que" (Whom/That)</h2>
+                <p data-translate="queDesc">"Que" is a direct object pronoun. It replaces the person or thing that receives the action of the verb. It's used when the subject of the main clause and the subordinate clause are different.</p>
+                <p><strong>Example:</strong> <span class="example-fr">Le livre <strong>que</strong> je lis est intéressant.</span> <br> (The book <strong>that</strong> I am reading is interesting.)</p>
+            </div>
+
+            <div class="explanation-card">
+                <h2 data-translate="ouTitle">Using "Où" (Where/When)</h2>
+                <p data-translate="ouDesc">"Où" is used to refer to a place (where) or a time (when). It replaces a noun that indicates location or a moment in time.</p>
+                <p><strong>Example (Place):</strong> <span class="example-fr">C'est la ville <strong>où</strong> je suis né.</span> <br> (This is the city <strong>where</strong> I was born.)</p>
+                <p><strong>Example (Time):</strong> <span class="example-fr">Le jour <strong>où</strong> nous nous sommes rencontrés.</span> <br> (The day <strong>when</strong> we met.)</p>
+            </div>
+
+            <div class="button-container">
+                <a href="quiz.html" class="btn" data-translate="startQuiz">Start Quiz</a>
+                <button id="export-pdf-button" class="btn btn-secondary" data-translate="exportPDF">Export to PDF</button>
+            </div>
+        </main>
+    </div>
+    <script type="module">
+        import { init as initTranslations } from './js/translations.js';
+        document.addEventListener('DOMContentLoaded', () => {
+            initTranslations();
+        });
+    </script>
+</body>
+</html>

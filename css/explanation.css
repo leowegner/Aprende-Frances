@@ -1,0 +1,90 @@
+/* Explanation Page Specific Styles */
+.explanation-page .container {
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0 2rem;
+    overflow-y: auto;
+    max-height: 90vh;
+}
+
+.explanation-page header {
+    background: transparent;
+    padding: 2rem 0;
+    text-align: center;
+    color: white;
+}
+
+.explanation-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    width: 100%;
+}
+
+.explanation-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.explanation-card h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+    font-size: 1.6rem;
+}
+
+.explanation-card p {
+    line-height: 1.7;
+    color: #555;
+}
+
+.explanation-card .example-fr {
+    font-style: italic;
+    color: #333;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 2.5rem 0;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.button-container .btn {
+    flex: 0 0 auto;
+    min-width: 160px;
+    height: 48px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.button-container .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 480px) {
+    .button-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .button-container .btn {
+        width: 100%;
+        max-width: 220px;
+    }
+}
